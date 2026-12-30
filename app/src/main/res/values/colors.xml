@@ -1,0 +1,5 @@
+<resources>
+    <color name="tf_primary">#1F5F6B</color>
+    <color name="tf_dark">#16222F</color>
+    <color name="tf_accent">#C88A2B</color>
+</resources>
